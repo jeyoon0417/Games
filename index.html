@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>JamesWorks — VS 시리즈 웹게임</title>
-<meta name="description" content="설치 없이 바로 하는 3D 웹게임. 산타 vs 루돌프 온라인 눈싸움 — 최대 16명이 같이 붙는다.">
+<title>JamesWorks — VS Series Web Games</title>
+<meta name="description" content="Free 3D web games, no download. Santa vs Rudolph online snowball fight — up to 16 players.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="JamesWorks — VS 시리즈">
-<meta property="og:description" content="설치 없이 바로! 산타 vs 루돌프 온라인 3D 눈싸움">
+<meta property="og:title" content="JamesWorks — VS Series">
+<meta property="og:description" content="Play instantly! Santa vs Rudolph online 3D snowball fight">
 <meta property="og:image" content="https://jamesworks.kr/assets/santa-cover.jpg">
 <meta property="og:url" content="https://jamesworks.kr/">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,21 +15,21 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e11d2e'/><text x='50' y='70' font-size='56' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' fill='white'>VS</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Noto+Sans:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
   :root { --bg: #0a1024; --ink: #f1f5ff; --mute: #9aa8cc; --red: #e11d2e; --green: #22c55e; --line: rgba(255,255,255,0.12); --card: rgba(255,255,255,0.05); }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
   body { min-height: 100vh; background: radial-gradient(1200px 600px at 70% -10%, #1d2b5c 0%, transparent 60%), radial-gradient(900px 500px at -10% 20%, #3a0d1c 0%, transparent 55%), var(--bg); overflow-x: hidden; }
   a { color: inherit; text-decoration: none; }
   #snow { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
   .wrap { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-  .display { font-family: 'Luckiest Guy', 'Noto Sans KR', sans-serif; font-weight: 400; letter-spacing: 0.02em; }
+  .display { font-family: 'Luckiest Guy', 'Noto Sans', sans-serif; font-weight: 400; letter-spacing: 0.02em; }
 
   header { display: flex; align-items: center; justify-content: space-between; padding: calc(16px + env(safe-area-inset-top)) 0 12px; }
   .logo { display: flex; align-items: center; gap: 10px; font-size: 26px; }
   .logo .mark { width: 38px; height: 38px; border-radius: 10px; background: var(--red); display: grid; place-items: center; font-size: 19px; box-shadow: 0 6px 20px rgba(225,29,46,0.45); transform: rotate(-6deg); }
-  .logo small { font-family: 'Noto Sans KR'; font-size: 12px; font-weight: 700; color: var(--mute); letter-spacing: 0.18em; display: block; margin-top: -2px; }
+  .logo small { font-family: 'Noto Sans'; font-size: 12px; font-weight: 700; color: var(--mute); letter-spacing: 0.18em; display: block; margin-top: -2px; }
   .hdr-link { font-size: 13px; color: var(--mute); border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; }
 
   /* featured game */
@@ -50,7 +50,7 @@
   .play svg { width: 22px; height: 22px; margin-top: -4px; }
 
   h2 { font-size: 28px; margin: 48px 0 16px; display: flex; align-items: baseline; gap: 12px; }
-  h2 span { font-family: 'Noto Sans KR'; font-size: 14px; color: var(--mute); font-weight: 500; }
+  h2 span { font-family: 'Noto Sans'; font-size: 14px; color: var(--mute); font-weight: 500; }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .card { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); transition: transform 0.15s, border-color 0.15s; }
   .card:hover { transform: translateY(-4px); border-color: rgba(255,255,255,0.3); }
@@ -100,44 +100,44 @@
 <div class="wrap">
   <header>
     <a class="logo display" href="/"><span class="mark">VS</span><span>JAMESWORKS<small>VS SERIES · WEB GAMES</small></span></a>
-    <a class="hdr-link" href="mailto:jamesworks0101@gmail.com">문의하기</a>
+    <a class="hdr-link" href="mailto:jamesworks0101@gmail.com">Contact</a>
   </header>
 
   <section class="hero">
     <video id="hero-video" autoplay muted loop playsinline preload="metadata"></video>
     <div class="hero-info">
       <div>
-        <div class="tags"><span class="tag live">ONLINE · 최대 16명</span><span class="tag">3D 눈싸움</span><span class="tag">설치 없음</span></div>
+        <div class="tags"><span class="tag live">ONLINE · UP TO 16</span><span class="tag">3D SNOWBALL FIGHT</span><span class="tag">NO DOWNLOAD</span></div>
         <h1 class="display">SANTA<span class="vs">VS</span>RUDOLPH</h1>
-        <p>산타 팀이냐 루돌프 팀이냐. 눈덩이 던지고, 썰매 타고, 선물 폭탄 떨어뜨리는 12 대 12 눈싸움.</p>
+        <p>Team Santa or Team Rudolph? Throw snowballs, ride sleighs and drop gift bombs in a 12 vs 12 snowball war.</p>
       </div>
       <a class="play" href="santa/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>PLAY</a>
     </div>
   </section>
 
-  <h2 class="display">VS SERIES <span>계속 늘어나는 대결 시리즈</span></h2>
+  <h2 class="display">VS SERIES <span>More showdowns on the way</span></h2>
   <div class="grid">
     <a class="card" href="santa/">
       <div class="thumb" style="background-image:url(assets/santa-card.jpg)"></div>
       <span class="badge on">PLAY</span>
-      <div class="meta"><h3>SANTA vs RUDOLPH</h3><div class="sub">온라인 3D 눈싸움</div></div>
+      <div class="meta"><h3>SANTA vs RUDOLPH</h3><div class="sub">Online 3D snowball fight</div></div>
     </a>
     <a class="card" href="mosquito/">
       <div class="thumb" style="background-image:url(assets/mosquito-card.jpg)"></div>
       <span class="badge on">PLAY</span>
-      <div class="meta"><h3>HUMAN vs MOSQUITO</h3><div class="sub">새벽 2시 집 안 대전쟁</div></div>
+      <div class="meta"><h3>HUMAN vs MOSQUITO</h3><div class="sub">2 AM battle for the house</div></div>
     </a>
     <div class="card locked wide">
       <div class="thumb mystery"><span class="q">?</span></div>
       <span class="badge soon">NEXT</span>
-      <div class="meta"><h3>??? vs ???</h3><div class="sub">다음 대결 준비 중</div></div>
+      <div class="meta"><h3>??? vs ???</h3><div class="sub">Next showdown in the works</div></div>
     </div>
   </div>
 
   <section class="why">
-    <div><b>설치 없이 바로</b><p>폰이든 컴퓨터든 링크 누르면 바로 시작해요.</p></div>
-    <div><b>친구랑 같이</b><p>같은 시간에 들어오면 자동으로 한 방에서 만나요.</p></div>
-    <div><b>무료</b><p>회원가입도 결제도 필요 없어요.</p></div>
+    <div><b>Play instantly</b><p>Phone or computer — tap the link and you're in.</p></div>
+    <div><b>Play with friends</b><p>Join at the same time and you land in the same match.</p></div>
+    <div><b>100% free</b><p>No sign-up, no payment.</p></div>
   </section>
 
   <footer>
