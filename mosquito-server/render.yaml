@@ -1,0 +1,12 @@
+# Render Blueprint for the HUMAN vs MOSQUITO online server.
+# When creating the Blueprint, set "Blueprint Path" to: mosquito-server/render.yaml
+services:
+  - type: web
+    name: human-vs-mosquito
+    runtime: node
+    plan: free
+    rootDir: mosquito-server
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeploy: true
